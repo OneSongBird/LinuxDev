@@ -1,25 +1,18 @@
 /**
- * @mainpage Игра «Угадай число» (guess)
+ * \mainpage
  *
- * @section intro_sec Введение
- * Программа загадывает целое число в диапазоне от 1 до 100 и предлагает
- * пользователю угадать его методом деления пополам. На каждом шаге программа
- * спрашивает, меньше ли загаданное число предложенного варианта, и ожидает
- * ответа `YES` или `NO`.
+ * \verbatim
+ * Usage: guess [OPTION...]
+ * Game "Guess a number from 1 to 100". All numbers will be roman with -r; Answer
+ * YES or NO.
  *
- * При запуске с ключом `-r` (или `--roman`) все числа в подсказках
- * выводятся в римской системе счисления.
+ *   -r, --roman                Show roman numbers
+ *   -?, --help                 Give this help list
+ *       --usage                Give a short usage message
+ *   -V, --version              Print program version
  *
- * @section usage_sec Использование
- * @code
- * ./guess          # игра в арабской системе счисления
- * ./guess -r       # игра в римской системе счисления
- * ./guess --help   # справка
- * @endcode
- *
- * Ответы пользователя:
- * - `YES` — загаданное число меньше предложенного.
- * - `NO`  — загаданное число больше или равно предложенному.
+ * Report bugs to <eliza.pevts721@yandex.ru>.
+ * \endverbatim
  */
 
 #include <stdio.h>

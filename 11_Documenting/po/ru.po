@@ -18,42 +18,42 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: guess.c:103
+#: guess.c:96
 #, c-format
 msgid "Show roman numbers"
 msgstr "Показывать числа римскими цифрами"
 
-#: guess.c:122
+#: guess.c:115
 #, c-format
 msgid "Give this help list"
 msgstr "Показать эту справку"
 
-#: guess.c:124
+#: guess.c:117
 #, c-format
 msgid "Give a short usage message"
 msgstr "Показать короткую справку по использованию"
 
-#: guess.c:126
+#: guess.c:119
 #, c-format
 msgid "Print program version"
 msgstr "Показать версию программы"
 
-#: guess.c:128
+#: guess.c:121
 #, c-format
 msgid "Report bugs to %s.\n"
 msgstr "Сообщайте об ошибках на %s.\n"
 
-#: guess.c:134
+#: guess.c:127
 #, c-format
 msgid "Game \"Guess a number from 1 to 100\". All numbers will be roman with -r; Answer YES or NO."
 msgstr "Игра \"Угадай число от 1 до 100\". С -r все числа в подсказках печатаются римскими цифрами; Отвечать нужно YES или NO."
 
-#: guess.c:159
+#: guess.c:152
 #, c-format
 msgid "Guess the number from %s to %s\n"
 msgstr "Загадай число от %s до %s\n"
 
-#: guess.c:164
+#: guess.c:157
 #, c-format
 msgid ""
 "\n"
@@ -62,17 +62,17 @@ msgstr ""
 "\n"
 "Это число меньше %s? Напиши YES или NO\n"
 
-#: guess.c:176
+#: guess.c:169
 #, c-format
 msgid "Wrong answer!\n"
 msgstr "Неправильный ответ!\n"
 
-#: guess.c:180
+#: guess.c:173
 #, c-format
 msgid "Empty line!\n"
 msgstr "Пустая строка!\n"
 
-#: guess.c:184
+#: guess.c:177
 #, c-format
 msgid "You guessed %s!\n"
 msgstr "Вы загадали %s!\n"
